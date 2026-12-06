@@ -1,0 +1,9 @@
+.git
+.wrangler
+.DS_Store
+README.md
+wrangler.jsonc
+vercel.json
+.assetsignore
+node_modules
+.gitignore
